@@ -2,6 +2,8 @@
 
 Builder of **AgentRouter** — one API key for every major AI model — plus tools and experiments.
 
+[![AgentRouter — One key. Every major AI model.](https://adzkii-git.github.io/agentrouter/assets/og-card.png)](https://agentrouter.org/register?aff=U1iX)
+
 ## Featured: [AgentRouter](https://github.com/adzkii-git/agentrouter)
 
 **One API key for every major AI model.** A unified, OpenAI-compatible LLM API gateway: point your existing OpenAI client at `https://agentrouter.org/v1` and swap the model name. Claude, GPT, DeepSeek, GLM, Gemini — one endpoint, one pay-as-you-go balance, no per-provider signups.
